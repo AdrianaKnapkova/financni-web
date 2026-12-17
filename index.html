@@ -123,7 +123,7 @@ const TOOLS=[
  {n:9,topic:"Náklady kapitálu",name:"WACC + finanční páka",d:"CAPM, vážené náklady, optimální struktura.",live:false},
  {n:10,topic:"Zisk a dividendy",name:"Bod zvratu",d:"Interaktivní break-even a provozní páka.",live:false},
  {n:11,topic:"Finanční plánování",name:"Pro forma výkazy",d:"Metoda % z tržeb, udržitelný růst.",live:false},
- {n:12,topic:"Oceňování podniku",name:"DCF playground",d:"Dvoufázové DCF a násobky — capstone.",live:false},
+ {n:12,topic:"Oceňování podniku",name:"Hodnota podniku (DCF)",d:"Zadej volné cash flow a WACC → hodnota podniku a vlastního kapitálu.",live:"ocenovani-dcf-kalkulacka-v1.html",ready:true},
 ];
 document.getElementById('toolgrid').innerHTML=TOOLS.filter(t=>t.ready).map(t=>{
   const live=!!t.live;
